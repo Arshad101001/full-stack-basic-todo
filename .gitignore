@@ -1,0 +1,27 @@
+# Node modules – ignore in root and both folders
+**/node_modules/
+
+# Build outputs
+frontend/build/
+frontend/dist/
+backend/build/
+backend/dist/
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+.pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sublime-*
+
+# Optional: lock files (uncomment if you don't want them)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
